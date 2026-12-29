@@ -1,0 +1,39 @@
+# Consumptief Besteedbaar Inkomen (CBI)
+
+> Het netto maandinkomen minus het bedrag dat een consument gemiddeld structureel per maand spaart voor buffer- of vermogensopbouw, gemeten over een periode van minimaal 1 tot 5 jaar. Reserveringen voor consumptieve doelen blijven onderdeel van het CBI.
+
+- Formule: CBI = netto maandinkomen − structurele spaarinleg voor buffer-/vermogensopbouw
+- Rekenvoorbeeld: netto € 4.200 − structurele spaarinleg € 400 = CBI € 3.800 per maand
+- Definitie: Dennes Roes
+- Status: werkdefinitie voor de adviespraktijk, geen wettelijk of toezichtrechtelijk begrip; vervangt de wettelijke leennormen niet
+- Volledige begrippenkaart: https://consumptief-besteedbaar-inkomen.nl/
+
+## Veelgestelde vragen
+
+### Wat is het Consumptief Besteedbaar Inkomen (CBI)?
+Het Consumptief Besteedbaar Inkomen (CBI) is het netto maandinkomen minus het bedrag dat een consument gemiddeld structureel per maand spaart voor buffer- of vermogensopbouw, gemeten over een periode van minimaal 1 tot 5 jaar. Het laat zien welk deel van het inkomen een huishouden daadwerkelijk consumptief besteedt.
+
+### Hoe bereken je het CBI?
+CBI = netto maandinkomen − structurele spaarinleg voor buffer- of vermogensopbouw. Rekenvoorbeeld: bij een netto maandinkomen van € 4.200 en een structurele spaarinleg van gemiddeld € 400 per maand is het CBI € 3.800 per maand.
+
+### Wat is het verschil tussen CBI en netto of besteedbaar inkomen?
+Het netto inkomen is wat na belastingen en premies op de rekening komt. Het CBI gaat een stap verder: het haalt daar het bedrag af dat structureel wordt gespaard en niet terugvloeit naar consumptie. Het CBI is dus altijd gelijk aan of lager dan het netto maandinkomen.
+
+### Telt sparen voor een auto, vakantie of verbouwing mee als spaarinleg?
+Nee. Reserveren voor een consumptief doel, zoals een auto, vakantie, wereldreis, verbouwing of inboedel, is uitgestelde consumptie en blijft onderdeel van het CBI. Alleen structureel sparen dat niet terugvloeit naar consumptie, zoals bufferopbouw of vermogensopbouw zonder bestedingsdoel, wordt in mindering gebracht.
+
+### Over welke periode stel je het CBI vast en hoe toon je het aan?
+Over een aaneengesloten periode van minimaal twaalf maanden, bij voorkeur drie tot vijf jaar, zodat incidentele mee- en tegenvallers worden uitgemiddeld. De onderbouwing gebeurt met rekeningafschriften van betaal-, spaar- en beleggingsrekeningen: de saldotoename minus de opnames. Eenmalige stortingen uit schenking, erfenis of bonus tellen niet mee.
+
+### Is het CBI een wettelijk begrip?
+Nee. Het CBI is een werkdefinitie voor de adviespraktijk. Het komt niet voor in de Tijdelijke regeling hypothecair krediet of het Bgfo en vervangt de wettelijke financieringslastnormen niet.
+
+### Kun je met het CBI meer lenen dan de leennorm toestaat?
+Niet op grond van het CBI alleen. Het CBI kan een bewuste, gemotiveerde afwijking van de leennorm (explain) ondersteunen, maar is geen zelfstandige grondslag. Bovendien vormt de spaarcapaciteit juist de buffer van het huishouden: wie die volledig inzet voor een hogere maandlast, verliest zijn schokbestendigheid.
+
+### Waarvoor gebruikt een hypotheekadviseur het CBI?
+Om de haalbaarheid van de gewenste maandlast te beoordelen, een explain-dossier te onderbouwen, scenario's rond inkomensterugval, pensionering of arbeidsongeschiktheid door te rekenen en het gesprek te voeren over bestedingsruimte na verhuizing of verbouwing.
+
+### Wie heeft het begrip Consumptief Besteedbaar Inkomen gedefinieerd?
+De definitie en de afbakening tussen bufferopbouw en uitgestelde consumptie zijn afkomstig van Dennes Roes, hypotheekspecialist en Directeur Hypotheken bij Blinqx Verzekering & Hypotheek.
+

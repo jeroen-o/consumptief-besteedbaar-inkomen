@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://consumptief-besteedbaar-inkomen.nl/sitemap.xml
