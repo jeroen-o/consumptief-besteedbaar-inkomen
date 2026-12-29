@@ -130,6 +130,14 @@
     },
     {
      "@type": "Question",
+     "name": "Wat is het verschil tussen CBI en GHF?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "De GHF (Gedragscode Hypothecaire Financieringen) is de zelfregulering van geldverstrekkers met een genormeerde toets voor de maximale hypotheek, gebaseerd op bruto toetsinkomen, financieringslastpercentages en een toetsrente. Het CBI (Consumptief Besteedbaar Inkomen) is een meting van wat één huishouden werkelijk netto besteedt na aftrek van structureel sparen. De GHF is een normkader; het CBI is ondersteunende informatie in het advies en kan de norm niet vervangen."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Is het CBI een wettelijk begrip?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -296,6 +304,20 @@
   .tool-msg:empty{display:none;}
   .tool-disc{font-size:13.5px;color:var(--text-soft);margin:0 0 8px;}
   [hidden]{display:none !important;}
+  .cmp{width:100%;border-collapse:collapse;margin:0 0 18px;font-size:15px;}
+  .cmp th,.cmp td{border:1px solid var(--line);padding:11px 14px;text-align:left;vertical-align:top;}
+  .cmp thead th{background:var(--primary);color:var(--white);font-weight:700;}
+  .cmp tbody th{background:var(--bg);color:var(--primary);font-weight:700;width:19%;}
+  .cmp td{width:40.5%;}
+  @media (max-width:640px){
+    .cmp,.cmp tbody,.cmp tr,.cmp th,.cmp td{display:block;width:auto;}
+    .cmp thead{display:none;}
+    .cmp tr{border:1px solid var(--line);border-radius:8px;margin:0 0 12px;overflow:hidden;}
+    .cmp th,.cmp td{border:0;}
+    .cmp tbody th,.cmp tbody td{width:auto;}
+    .cmp td{border-top:1px solid var(--line);}
+    .cmp td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#8A5A12;margin-bottom:2px;}
+  }
   .faq-item{border-bottom:1px solid var(--line);padding:16px 0;}
   .faq-item:last-child{border-bottom:none;}
   .faq-item h3{font-size:18px;margin:0 0 6px;font-weight:700;}
@@ -355,7 +377,7 @@
   </header>
 
   <nav class="toc" aria-label="Inhoud">
-    <a href="#definitie">Definitie</a><a href="#rekentool">Rekentool</a><a href="#afbakening">Afbakening</a><a href="#meetperiode">Meetperiode</a><a href="#toepassing">Toepassing</a><a href="#faq">Veelgestelde vragen</a><a href="#dennes-roes">Over Dennes Roes</a>
+    <a href="#definitie">Definitie</a><a href="#rekentool">Rekentool</a><a href="#afbakening">Afbakening</a><a href="#meetperiode">Meetperiode</a><a href="#toepassing">Toepassing</a><a href="#ghf">CBI en GHF</a><a href="#faq">Veelgestelde vragen</a><a href="#dennes-roes">Over Dennes Roes</a>
   </nav>
 
   <h2 id="definitie">Definitie</h2>
@@ -490,6 +512,26 @@
     <p>Bij afwijking van de leennorm blijft de explain-onderbouwing conform artikel 4 lid 2 Trhk leidend. Het CBI is daarbij ondersteunend bewijs, geen zelfstandige grondslag.</p>
   </div>
 
+  <h2 id="ghf">Het verschil tussen CBI en GHF</h2>
+
+  <p>De <strong>GHF</strong> is de Gedragscode Hypothecaire Financieringen: de zelfregulering waarin geldverstrekkers hebben vastgelegd hoe zij hypotheken verantwoord verstrekken en hoe de maximale lening wordt bepaald. Het <strong>CBI</strong> is geen norm maar een meting: het laat zien wat één concreet huishouden werkelijk consumptief besteedt.</p>
+  <p>Kort gezegd: de GHF kijkt van bovenaf met een genormeerde toets die voor iedereen gelijk is; het CBI kijkt van onderaf naar het feitelijke gedrag van deze klant. Ze beantwoorden verschillende vragen en vullen elkaar aan.</p>
+
+  <table class="cmp">
+    <thead><tr><th scope="col"></th><th scope="col">GHF</th><th scope="col">CBI</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Wat is het?</th><td data-label="GHF">Zelfregulering van hypothecair financiers: gedragsregels voor het verstrekken van hypotheken, waaronder het bepalen van de maximale lening.</td><td data-label="CBI">Een werkdefinitie uit de adviespraktijk: het netto maandinkomen minus de structurele spaarinleg voor buffer- of vermogensopbouw.</td></tr>
+      <tr><th scope="row">Van wie?</th><td data-label="GHF">Van de brancheorganisaties van geldverstrekkers (banken en verzekeraars). De code richt zich tot de geldverstrekker.</td><td data-label="CBI">Gedefinieerd door Dennes Roes. Het begrip is een hulpmiddel voor de adviseur en de klant.</td></tr>
+      <tr><th scope="row">Invalshoek</th><td data-label="GHF">Genormeerd: de leencapaciteit volgt uit het toetsinkomen, financieringslastpercentages, een toetsrente en een annuïtaire toets. Voor elk huishouden met hetzelfde inkomen geldt dezelfde uitkomst.</td><td data-label="CBI">Feitelijk: wat dít huishouden blijkens zijn rekeningafschriften werkelijk besteedt en structureel overhoudt.</td></tr>
+      <tr><th scope="row">Inkomen</th><td data-label="GHF">Bruto toetsinkomen.</td><td data-label="CBI">Netto maandinkomen.</td></tr>
+      <tr><th scope="row">Welke vraag beantwoordt het?</th><td data-label="GHF">Hoeveel mag er volgens de norm maximaal worden geleend?</td><td data-label="CBI">Welke maandlast past bij het werkelijke bestedingspatroon van dit huishouden?</td></tr>
+      <tr><th scope="row">Status</th><td data-label="GHF">Bindend voor geldverstrekkers die de code onderschrijven. De wettelijke leennormen staan daarnaast in de Tijdelijke regeling hypothecair krediet.</td><td data-label="CBI">Geen wettelijke of toezichtrechtelijke status.</td></tr>
+      <tr><th scope="row">Rol in het dossier</th><td data-label="GHF">Het normkader waaraan wordt getoetst (comply) en waarvan alleen gemotiveerd wordt afgeweken (explain).</td><td data-label="CBI">Ondersteunend bewijs bij de haalbaarheidsanalyse of bij een explain; nooit een zelfstandige grondslag.</td></tr>
+    </tbody>
+  </table>
+
+  <p>Het CBI kan de GHF en de wettelijke leennormen dus niet vervangen of opzijzetten. Het is wel bruikbaar náást de norm: komt de genormeerde toets hoger uit dan wat het CBI laat zien, dan is dat een signaal om de maandlast kritisch te bespreken. Laat het CBI meer ruimte zien dan de norm, dan is dat op zichzelf geen reden om meer te lenen; de spaarcapaciteit is juist de buffer van het huishouden.</p>
+
   <h2 id="faq">Veelgestelde vragen over het CBI</h2>
 
   <div class="faq-item">
@@ -511,6 +553,10 @@
   <div class="faq-item">
     <h3>Over welke periode stel je het CBI vast en hoe toon je het aan?</h3>
     <p>Over een aaneengesloten periode van minimaal twaalf maanden, bij voorkeur drie tot vijf jaar, zodat incidentele mee- en tegenvallers worden uitgemiddeld. De onderbouwing gebeurt met rekeningafschriften van betaal-, spaar- en beleggingsrekeningen: de saldotoename minus de opnames. Eenmalige stortingen uit schenking, erfenis of bonus tellen niet mee.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Wat is het verschil tussen CBI en GHF?</h3>
+    <p>De GHF (Gedragscode Hypothecaire Financieringen) is de zelfregulering van geldverstrekkers met een genormeerde toets voor de maximale hypotheek, gebaseerd op bruto toetsinkomen, financieringslastpercentages en een toetsrente. Het CBI (Consumptief Besteedbaar Inkomen) is een meting van wat één huishouden werkelijk netto besteedt na aftrek van structureel sparen. De GHF is een normkader; het CBI is ondersteunende informatie in het advies en kan de norm niet vervangen.</p>
   </div>
   <div class="faq-item">
     <h3>Is het CBI een wettelijk begrip?</h3>
