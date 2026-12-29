@@ -194,7 +194,7 @@
     line-height:1.65;
     -webkit-font-smoothing:antialiased;
   }
-  .wrap{max-width:1140px;margin:0 auto;padding:32px 20px 64px;}
+  .wrap{max-width:1320px;margin:0 auto;padding:32px 20px 64px;}
   .card{
     background:var(--white);
     border:1px solid var(--line);
@@ -266,7 +266,7 @@
     padding:18px 22px;font-size:14.5px;color:var(--text-soft);
   }
   .src strong{color:var(--primary);}
-  .actions{max-width:1140px;margin:0 auto;padding:0 20px;text-align:right;}
+  .actions{max-width:1320px;margin:0 auto;padding:0 20px;text-align:right;}
   button{
     font-family:inherit;font-size:14px;font-weight:700;cursor:pointer;
     background:var(--primary);color:var(--white);border:none;
@@ -318,6 +318,15 @@
     .cmp td{border-top:1px solid var(--line);}
     .cmp td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#8A5A12;margin-bottom:2px;}
   }
+  .ex{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px 26px;margin:0 0 18px;}
+  .ex h3{font-size:19px;margin:0 0 10px;}
+  .ex h4{margin:18px 0 6px;font-size:16px;}
+  .ex table{width:100%;border-collapse:collapse;font-size:15px;margin:0 0 4px;}
+  .ex td{padding:6px 0;border-bottom:1px solid var(--line);vertical-align:top;}
+  .ex td:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600;padding-left:16px;}
+  .ex tr.tot td{border-bottom:0;border-top:2px solid var(--primary);font-weight:700;color:var(--primary);}
+  .ex .concl{margin:16px 0 0;padding:14px 18px;background:var(--white);border-left:5px solid var(--accent);border-radius:0 8px 8px 0;}
+  .ex small{display:block;margin-top:12px;font-size:13.5px;color:var(--text-soft);line-height:1.5;}
   .faq-item{border-bottom:1px solid var(--line);padding:16px 0;}
   .faq-item:last-child{border-bottom:none;}
   .faq-item h3{font-size:18px;margin:0 0 6px;font-weight:700;}
@@ -344,6 +353,7 @@
     .wrap{padding:20px 12px 48px;}
     .actions{padding:0 12px;}
     .tool{padding:18px 16px;}
+    .ex{padding:18px 16px;}
     .tool-out{padding:18px;flex-basis:100%;}
     .tool-out .big dd{font-size:30px;}
     .lead,.note{padding:18px 18px;}
@@ -529,6 +539,41 @@
       <tr><th scope="row">Rol in het dossier</th><td data-label="GHF">Het normkader waaraan wordt getoetst (comply) en waarvan alleen gemotiveerd wordt afgeweken (explain).</td><td data-label="CBI">Ondersteunend bewijs bij de haalbaarheidsanalyse of bij een explain; nooit een zelfstandige grondslag.</td></tr>
     </tbody>
   </table>
+
+  <div class="ex" id="ghf-voorbeeld">
+    <h3>Rekenvoorbeeld: norm en werkelijkheid naast elkaar</h3>
+    <p>Een huurder wil een woning kopen. Bruto toetsinkomen € 66.000 per jaar, netto maandinkomen € 4.200, structurele spaarinleg € 400 per maand en een huidige huur van € 1.000 per maand.</p>
+
+    <h4>Stap 1 — de genormeerde toets (GHF)</h4>
+    <table>
+      <tr><td>Bruto toetsinkomen per jaar</td><td>€ 66.000</td></tr>
+      <tr><td>Financieringslastpercentage (aanname)</td><td>24%</td></tr>
+      <tr><td>Toegestane bruto jaarlast</td><td>€ 15.840</td></tr>
+      <tr class="tot"><td>Toegestane bruto maandlast</td><td>€ 1.320</td></tr>
+    </table>
+    <p style="margin:8px 0 0">Bij een toetsrente van 5% (aanname) en een annuïtaire looptijd van 30 jaar hoort daar een lening van circa € 246.000 bij.</p>
+
+    <h4>Stap 2 — het werkelijke bestedingspatroon (CBI)</h4>
+    <table>
+      <tr><td>Netto maandinkomen</td><td>€ 4.200</td></tr>
+      <tr><td>Structurele spaarinleg voor de buffer</td><td>− € 400</td></tr>
+      <tr class="tot"><td>CBI per maand</td><td>€ 3.800</td></tr>
+      <tr><td>Waarvan huidige woonlast (huur)</td><td>€ 1.000</td></tr>
+      <tr><td>Waarvan overige consumptie</td><td>€ 2.800</td></tr>
+    </table>
+
+    <h4>Stap 3 — de maximale maandlast getoetst aan het CBI</h4>
+    <table>
+      <tr><td>Netto maandinkomen</td><td>€ 4.200</td></tr>
+      <tr><td>Overige consumptie (ongewijzigd)</td><td>− € 2.800</td></tr>
+      <tr><td>Nieuwe maandlast volgens de norm</td><td>− € 1.320</td></tr>
+      <tr class="tot"><td>Resterende spaarruimte per maand</td><td>€ 80</td></tr>
+    </table>
+
+    <p class="concl"><strong>Wat dit laat zien:</strong> volgens de genormeerde toets past de hypotheek. Het CBI maakt zichtbaar wat de norm niet toont: de woonlast stijgt met € 320 per maand en de bufferopbouw zakt van € 400 naar € 80 per maand, tenzij het huishouden € 320 minder gaat consumeren. De norm bepaalt wat maximaal mag; het CBI voedt het gesprek over wat voor deze klant wenselijk is.</p>
+
+    <small>Fictief en vereenvoudigd voorbeeld. Het financieringslastpercentage en de toetsrente zijn aannames ter illustratie en geen actuele normbedragen; hypotheekrenteaftrek, eigenaarslasten (onderhoud, verzekeringen, heffingen) en overige toetsregels zijn buiten beschouwing gelaten.</small>
+  </div>
 
   <p>Het CBI kan de GHF en de wettelijke leennormen dus niet vervangen of opzijzetten. Het is wel bruikbaar náást de norm: komt de genormeerde toets hoger uit dan wat het CBI laat zien, dan is dat een signaal om de maandlast kritisch te bespreken. Laat het CBI meer ruimte zien dan de norm, dan is dat op zichzelf geen reden om meer te lenen; de spaarcapaciteit is juist de buffer van het huishouden.</p>
 
