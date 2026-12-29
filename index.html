@@ -7,13 +7,26 @@
 <meta name="description" content="Consumptief Besteedbaar Inkomen (CBI): het netto maandinkomen minus de structurele spaarinleg voor bufferopbouw. Definitie van Dennes Roes, formule, rekenvoorbeeld en veelgestelde vragen.">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
 <link rel="canonical" href="https://consumptief-besteedbaar-inkomen.nl/">
+<meta name="theme-color" content="#003057">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="Consumptief Besteedbaar Inkomen (CBI)">
-<meta property="og:title" content="Consumptief Besteedbaar Inkomen (CBI): definitie, formule en FAQ">
-<meta property="og:description" content="Consumptief Besteedbaar Inkomen (CBI): het netto maandinkomen minus de structurele spaarinleg voor bufferopbouw. Definitie van Dennes Roes, formule, rekenvoorbeeld en veelgestelde vragen.">
+<meta property="og:title" content="Consumptief Besteedbaar Inkomen (CBI): wat kan een huishouden écht besteden?">
+<meta property="og:description" content="Netto maandinkomen minus wat je structureel spaart voor je buffer. Definitie van Dennes Roes, met rekentool, afbakening en veelgestelde vragen voor het hypotheekadvies.">
 <meta property="og:url" content="https://consumptief-besteedbaar-inkomen.nl/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://consumptief-besteedbaar-inkomen.nl/og-image.png">
+<meta property="og:image:secure_url" content="https://consumptief-besteedbaar-inkomen.nl/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CBI = netto maandinkomen − structurele spaarinleg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Consumptief Besteedbaar Inkomen (CBI): wat kan een huishouden écht besteden?">
+<meta name="twitter:description" content="Netto maandinkomen minus wat je structureel spaart voor je buffer. Definitie van Dennes Roes, met rekentool, afbakening en veelgestelde vragen voor het hypotheekadvies.">
+<meta name="twitter:image" content="https://consumptief-besteedbaar-inkomen.nl/og-image.png">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -252,12 +265,50 @@
     border-radius:6px;padding:10px 20px;margin-bottom:16px;
   }
   button:hover{background:#00243f;}
+  .tool{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:24px 26px;margin:0 0 12px;}
+  .tool-grid{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start;}
+  .tool-in{flex:1 1 340px;min-width:0;}
+  .tool-out{flex:1 1 300px;background:var(--primary);color:var(--white);border-radius:8px;padding:22px 24px;}
+  .modes{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;border:0;padding:0;}
+  .modes legend{font-weight:700;color:var(--primary);padding:0;margin-bottom:8px;font-size:15px;}
+  .modes label{flex:1 1 150px;cursor:pointer;}
+  .modes input{position:absolute;opacity:0;}
+  .modes span{display:block;text-align:center;font-size:14px;font-weight:700;padding:9px 12px;border-radius:6px;border:1px solid var(--line);background:var(--white);color:var(--primary);}
+  .modes input:checked + span{background:var(--primary);color:var(--white);border-color:var(--primary);}
+  .modes input:focus-visible + span{outline:3px solid var(--accent);outline-offset:2px;}
+  .field{margin:0 0 14px;}
+  .field label{display:block;font-weight:700;color:var(--primary);font-size:15px;margin-bottom:4px;}
+  .field small{display:block;color:var(--text-soft);font-size:13px;line-height:1.45;margin-top:4px;}
+  .inp{display:flex;align-items:center;background:var(--white);border:1px solid #B8C6CF;border-radius:6px;overflow:hidden;}
+  .inp:focus-within{border-color:var(--primary);box-shadow:0 0 0 3px rgba(229,161,56,.35);}
+  .inp i{font-style:normal;padding:0 0 0 12px;color:var(--text-soft);font-weight:600;}
+  .inp b{font-weight:600;padding:0 12px 0 0;color:var(--text-soft);font-size:14px;}
+  .inp input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:inherit;font-size:17px;font-variant-numeric:tabular-nums;padding:10px 12px;text-align:right;color:var(--text);}
+  .tool-out dl{margin:0;}
+  .tool-out .row{display:flex;justify-content:space-between;gap:16px;padding:7px 0;font-size:15px;border-bottom:1px solid rgba(255,255,255,.18);}
+  .tool-out dt{color:#D5E0E8;}
+  .tool-out dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;}
+  .tool-out .big{margin-top:16px;}
+  .tool-out .big dt{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700;}
+  .tool-out .big dd{font-size:36px;line-height:1.2;font-family:"DM Serif Display",Georgia,serif;font-weight:400;white-space:normal;}
+  .tool-out .big small{font-size:14px;font-family:inherit;color:#D5E0E8;}
+  .tool-msg{margin:14px 0 0;font-size:14px;line-height:1.5;color:#FFE3B0;}
+  .tool-msg:empty{display:none;}
+  .tool-disc{font-size:13.5px;color:var(--text-soft);margin:0 0 8px;}
+  [hidden]{display:none !important;}
   .faq-item{border-bottom:1px solid var(--line);padding:16px 0;}
   .faq-item:last-child{border-bottom:none;}
   .faq-item h3{font-size:18px;margin:0 0 6px;font-weight:700;}
   .faq-item p{margin:0;}
-  .toc{font-size:14.5px;margin:0 0 8px;color:var(--text-soft);}
-  .toc a{margin-right:14px;white-space:nowrap;}
+  .toc{font-size:14.5px;margin:0 0 8px;color:var(--text-soft);display:flex;flex-wrap:wrap;gap:6px 16px;}
+  .toc a{white-space:nowrap;}
+  .brand{display:block;margin:0 0 22px;line-height:0;}
+  .brand img{height:48px;width:auto;max-width:100%;}
+  .share{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:36px 0 0;font-size:14px;}
+  .share strong{color:var(--primary);margin-right:4px;}
+  .share a,.share button{display:inline-block;font:inherit;font-size:14px;font-weight:700;text-decoration:none;cursor:pointer;background:var(--white);color:var(--primary);border:1px solid var(--primary);border-radius:6px;padding:7px 14px;margin:0;}
+  .share a:hover,.share button:hover{background:var(--primary);color:var(--white);}
+  footer.doc p{margin:0 0 6px;}
   .bio{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start;margin-bottom:8px;}
   .bio img{width:160px;height:160px;border-radius:50%;object-fit:cover;border:3px solid var(--accent);flex:0 0 auto;}
   .bio-text{flex:1 1 320px;}
@@ -274,7 +325,8 @@
   }
   @media print{
     body{background:#fff;}
-    .actions,.toc{display:none;}
+    .actions,.toc,.share{display:none;}
+    .tool-out,.formula{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
     .card{border:none;padding:0;}
     .wrap{padding:0;}
   }
@@ -290,13 +342,14 @@
 <article class="card" id="doc">
 
   <header class="doc">
+    <a class="brand" href="./" aria-label="CBI — Consumptief Besteedbaar Inkomen"><img src="logo.svg" alt="CBI — Consumptief Besteedbaar Inkomen" width="322" height="48"></a>
     <p class="eyebrow">Begrippenkaart hypothecair advies</p>
     <h1>Consumptief Besteedbaar Inkomen (CBI)</h1>
     <p class="sub">Definitie, afbakening en toepassing in de adviespraktijk</p>
   </header>
 
   <nav class="toc" aria-label="Inhoud">
-    <a href="#definitie">Definitie</a><a href="#afbakening">Afbakening</a><a href="#meetperiode">Meetperiode</a><a href="#toepassing">Toepassing</a><a href="#faq">Veelgestelde vragen</a><a href="#dennes-roes">Over Dennes Roes</a>
+    <a href="#definitie">Definitie</a><a href="#rekentool">Rekentool</a><a href="#afbakening">Afbakening</a><a href="#meetperiode">Meetperiode</a><a href="#toepassing">Toepassing</a><a href="#faq">Veelgestelde vragen</a><a href="#dennes-roes">Over Dennes Roes</a>
   </nav>
 
   <h2 id="definitie">Definitie</h2>
@@ -312,6 +365,72 @@
   </div>
 
   <p><strong>Rekenvoorbeeld:</strong> een huishouden met een netto maandinkomen van € 4.200 dat gemiddeld € 400 per maand structureel spaart voor de buffer, heeft een CBI van € 3.800 per maand. Spaart datzelfde huishouden daarnaast € 150 per maand voor de vakantie, dan blijft het CBI € 3.800: dat is uitgestelde consumptie.</p>
+
+  <h2 id="rekentool">CBI berekenen</h2>
+
+  <p>Vul het netto maandinkomen en de structurele spaarinleg in. Weet u de spaarinleg niet precies, laat hem dan afleiden uit de saldi van uw spaar- en beleggingsrekeningen.</p>
+
+  <div class="tool" id="tool">
+    <div class="tool-grid">
+      <div class="tool-in">
+        <div class="field">
+          <label for="t-netto">Netto maandinkomen huishouden</label>
+          <div class="inp"><i>€</i><input type="text" inputmode="numeric" autocomplete="off" id="t-netto" data-eur value="4.200" aria-describedby="t-netto-h"></div>
+          <small id="t-netto-h">Alle structurele netto inkomsten per maand samen, zonder incidentele bonussen.</small>
+        </div>
+        <fieldset class="modes">
+          <legend>Structurele spaarinleg</legend>
+          <label><input type="radio" name="t-mode" value="direct" checked><span>Bedrag per maand</span></label>
+          <label><input type="radio" name="t-mode" value="saldo"><span>Afleiden uit saldi</span></label>
+        </fieldset>
+        <div id="t-direct">
+        <div class="field">
+          <label for="t-spaar">Gemiddelde spaarinleg per maand</label>
+          <div class="inp"><i>€</i><input type="text" inputmode="numeric" autocomplete="off" id="t-spaar" data-eur value="400" aria-describedby="t-spaar-h"></div>
+          <small id="t-spaar-h">Alleen sparen of beleggen voor buffer of vermogen. Reserveringen voor auto, vakantie of verbouwing telt u niet mee.</small>
+        </div>
+        </div>
+        <div id="t-saldo" hidden>
+          <div class="field">
+            <label for="t-mnd">Meetperiode</label>
+            <div class="inp"><input type="text" inputmode="numeric" autocomplete="off" id="t-mnd" value="36" aria-describedby="t-mnd-h"><b>maanden</b></div>
+            <small id="t-mnd-h">Minimaal 12 maanden, bij voorkeur 36 tot 60.</small>
+          </div>
+        <div class="field">
+          <label for="t-begin">Saldo begin meetperiode</label>
+          <div class="inp"><i>€</i><input type="text" inputmode="numeric" autocomplete="off" id="t-begin" data-eur value="" aria-describedby="t-begin-h"></div>
+          <small id="t-begin-h">Spaar- en beleggingsrekeningen samen.</small>
+        </div>
+        <div class="field">
+          <label for="t-eind">Saldo einde meetperiode</label>
+          <div class="inp"><i>€</i><input type="text" inputmode="numeric" autocomplete="off" id="t-eind" data-eur value="" aria-describedby="t-eind-h"></div>
+          <small id="t-eind-h">Spaar- en beleggingsrekeningen samen.</small>
+        </div>
+        <div class="field">
+          <label for="t-eenmalig">Eenmalige stortingen in de periode</label>
+          <div class="inp"><i>€</i><input type="text" inputmode="numeric" autocomplete="off" id="t-eenmalig" data-eur value="" aria-describedby="t-eenmalig-h"></div>
+          <small id="t-eenmalig-h">Schenking, erfenis, bonus of verkoopopbrengst; geen structurele spaarcapaciteit.</small>
+        </div>
+        <div class="field">
+          <label for="t-doel">Waarvan gereserveerd voor consumptie</label>
+          <div class="inp"><i>€</i><input type="text" inputmode="numeric" autocomplete="off" id="t-doel" data-eur value="" aria-describedby="t-doel-h"></div>
+          <small id="t-doel-h">Deel van de saldotoename dat bestemd is voor auto, vakantie, verbouwing of vaste jaarlasten.</small>
+        </div>
+        </div>
+      </div>
+      <div class="tool-out" aria-live="polite">
+        <dl>
+          <div class="row"><dt>Netto maandinkomen</dt><dd id="o-netto">–</dd></div>
+          <div class="row"><dt>Structurele spaarinleg</dt><dd id="o-spaar">–</dd></div>
+          <div class="row"><dt>Spaarquote</dt><dd id="o-quote">–</dd></div>
+          <div class="big"><dt>Consumptief Besteedbaar Inkomen</dt><dd><span id="o-cbi">–</span> <small>per maand</small></dd></div>
+          <div class="row" style="border-bottom:0;margin-top:6px"><dt>Per jaar</dt><dd id="o-jaar">–</dd></div>
+        </dl>
+        <p class="tool-msg" id="o-msg"></p>
+      </div>
+    </div>
+  </div>
+  <p class="tool-disc">Indicatieve berekening op basis van uw eigen invoer; er wordt niets opgeslagen of verzonden. Bij afleiden uit saldi telt koersresultaat op beleggingen mee in de saldotoename. De uitkomst is geen leenadvies en geen toets aan de wettelijke leennormen.</p>
 
   <h2 id="afbakening">Afbakening van de spaarcomponent</h2>
 
@@ -445,15 +564,83 @@
     <li id="b8"><a href="https://www.hypothecairplanner.nl/adviseur/dh-dennes-roes" target="_blank" rel="noopener">Hypothecairplanner.nl — D.H. (Dennes) Roes</a></li>
   </ol>
 
+  <div class="share">
+    <strong>Deel deze pagina:</strong>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fconsumptief-besteedbaar-inkomen.nl%2F" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://wa.me/?text=Consumptief%20Besteedbaar%20Inkomen%20%28CBI%29%3A%20wat%20kan%20een%20huishouden%20%C3%A9cht%20besteden%3F%20https%3A//consumptief-besteedbaar-inkomen.nl/" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="mailto:?subject=Consumptief%20Besteedbaar%20Inkomen%20%28CBI%29%3A%20wat%20kan%20een%20huishouden%20%C3%A9cht%20besteden%3F&amp;body=Consumptief%20Besteedbaar%20Inkomen%20%28CBI%29%3A%20wat%20kan%20een%20huishouden%20%C3%A9cht%20besteden%3F%20https%3A//consumptief-besteedbaar-inkomen.nl/">E-mail</a>
+    <button type="button" onclick="copyLink(this)">Kopieer link</button>
+  </div>
+
   <footer class="doc">
-    Begrippenkaart Consumptief Besteedbaar Inkomen (CBI) — versie 29 december 2026
+    <p>Begrippenkaart Consumptief Besteedbaar Inkomen (CBI) — versie 29 december 2026</p>
+    <p>Zie ook: <a href="https://verzekeringhypotheek.blinqx.tech/" target="_blank" rel="noopener">Blinqx Hypotheekadvies Software</a></p>
   </footer>
 
 </article>
 </div>
 
 <script>
+(function(){
+  var $=function(id){return document.getElementById(id);};
+  var nf=new Intl.NumberFormat('nl-NL',{maximumFractionDigits:0});
+  function num(el){var d=el.value.replace(/[^0-9]/g,'');return d?parseInt(d,10):0;}
+  function eur(n){return (n<0?'− ':'')+'€ '+nf.format(Math.abs(Math.round(n)));}
+  function fmt(el){
+    var before=el.value.slice(0,el.selectionStart).replace(/[^0-9]/g,'').length;
+    var d=el.value.replace(/[^0-9]/g,'').replace(/^0+(?=[0-9])/,'').slice(0,9);
+    el.value=d?nf.format(parseInt(d,10)):'';
+    var pos=0,seen=0;
+    while(pos<el.value.length&&seen<before){if(/[0-9]/.test(el.value.charAt(pos)))seen++;pos++;}
+    try{el.setSelectionRange(pos,pos);}catch(e){}
+  }
+  function mode(){return document.querySelector('input[name="t-mode"]:checked').value;}
+  function calc(){
+    var netto=num($('t-netto')),spaar=0,msg=[],m=mode();
+    $('t-direct').hidden=m!=='direct';$('t-saldo').hidden=m!=='saldo';
+    if(m==='direct'){spaar=num($('t-spaar'));}
+    else{
+      var mnd=num($('t-mnd'));
+      if(mnd<1){msg.push('Vul een meetperiode in maanden in.');}
+      else{
+        if(mnd<12)msg.push('Een meetperiode korter dan 12 maanden is te kort om structureel spaargedrag vast te stellen.');
+        var toename=num($('t-eind'))-num($('t-begin'))-num($('t-eenmalig'))-num($('t-doel'));
+        spaar=toename/mnd;
+        if(toename<0){msg.push('Het saldo is na correcties gedaald: er is in deze periode ingeteerd ('+eur(-toename/mnd)+' per maand). De structurele spaarinleg is op € 0 gezet.');spaar=0;}
+      }
+    }
+    if(netto>0&&spaar>netto){msg.push('De spaarinleg is hoger dan het netto inkomen. Controleer de invoer.');}
+    var cbi=netto-spaar;
+    $('o-netto').textContent=netto?eur(netto):'–';
+    $('o-spaar').textContent=netto||spaar?eur(spaar):'–';
+    $('o-quote').textContent=netto?(spaar/netto*100).toLocaleString('nl-NL',{minimumFractionDigits:1,maximumFractionDigits:1})+'%':'–';
+    $('o-cbi').textContent=netto?eur(cbi):'–';
+    $('o-jaar').textContent=netto?eur(cbi*12):'–';
+    $('o-msg').textContent=msg.join(' ');
+  }
+  var t=$('tool');
+  t.addEventListener('input',function(e){
+    if(e.target.hasAttribute('data-eur'))fmt(e.target);
+    else if(e.target.id==='t-mnd')e.target.value=e.target.value.replace(/[^0-9]/g,'').slice(0,3);
+    calc();
+  });
+  t.addEventListener('change',calc);
+  calc();
+})();
+function copyLink(btn){
+  var url='https://consumptief-besteedbaar-inkomen.nl/',done=function(){var t=btn.textContent;btn.textContent='Link gekopieerd';setTimeout(function(){btn.textContent=t;},1800);};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(done,function(){window.prompt('Kopieer de link:',url);});}
+  else{window.prompt('Kopieer de link:',url);}
+}
+function syncForm(){
+  var els=document.querySelectorAll('#tool input');
+  for(var i=0;i<els.length;i++){
+    if(els[i].type==='radio'){if(els[i].checked)els[i].setAttribute('checked','');else els[i].removeAttribute('checked');}
+    else els[i].setAttribute('value',els[i].value);
+  }
+}
 function printDoc(){
+  syncForm();
   var w = window.open('', '_blank');
   if(!w){ alert('Sta pop-ups toe om te kunnen printen.'); return; }
   w.document.open();
