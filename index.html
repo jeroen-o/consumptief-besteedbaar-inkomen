@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Consumptief Besteedbaar Inkomen (CBI) — definitie</title>
+<meta name="description" content="Definitie, afbakening en toepassing van het Consumptief Besteedbaar Inkomen (CBI) in het hypothecair advies. Definitie: Dennes Roes.">
+<style>
+  :root{
+    --primary:#003057;
+    --accent:#E5A138;
+    --bg:#F4F7F9;
+    --text:#333333;
+    --text-soft:#4A4A4A;
+    --line:#D7E0E6;
+    --white:#FFFFFF;
+    --warn-bg:#FDF6EA;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:"Plus Jakarta Sans","DM Sans","Segoe UI",system-ui,-apple-system,Arial,sans-serif;
+    font-size:16px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:32px 20px 64px;}
+  .card{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:40px;
+  }
+  header.doc{border-bottom:3px solid var(--accent);padding-bottom:20px;margin-bottom:28px;}
+  .eyebrow{
+    font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin:0 0 8px;
+  }
+  h1{
+    font-family:"DM Serif Display",Georgia,"Times New Roman",serif;
+    font-weight:400;color:var(--primary);
+    font-size:42px;line-height:1.15;margin:0 0 10px;
+  }
+  .sub{margin:0;color:var(--text-soft);font-size:16px;}
+  h2{
+    font-family:"DM Serif Display",Georgia,serif;font-weight:400;
+    color:var(--primary);font-size:32px;line-height:1.2;
+    margin:40px 0 14px;
+  }
+  h3{font-size:24px;color:var(--primary);margin:28px 0 10px;font-weight:600;}
+  h4{font-size:17px;color:var(--primary);margin:22px 0 8px;font-weight:700;}
+  p{margin:0 0 14px;}
+  ul{margin:0 0 16px;padding-left:22px;}
+  li{margin-bottom:7px;}
+  .lead{
+    background:var(--bg);
+    border-left:5px solid var(--primary);
+    border-radius:0 8px 8px 0;
+    padding:22px 26px;margin:0 0 24px;
+  }
+  .lead p:last-child{margin-bottom:0;}
+  .term{font-weight:700;color:var(--primary);font-size:19px;display:block;margin-bottom:4px;}
+  .formula{
+    background:var(--primary);color:var(--white);
+    border-radius:8px;padding:20px 24px;text-align:center;
+    font-size:18px;font-weight:600;margin:20px 0 28px;
+    line-height:1.5;
+  }
+  .formula span{color:var(--accent);}
+  .cols{display:flex;flex-wrap:wrap;gap:20px;align-items:stretch;margin-bottom:8px;}
+  .col{
+    flex:1 1 300px;background:var(--bg);border:1px solid var(--line);
+    border-radius:8px;padding:20px 22px;display:flex;flex-direction:column;
+  }
+  .col h4{margin-top:0;}
+  .col ul{margin-bottom:0;}
+  .tag{
+    display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+    font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:10px;
+  }
+  .tag-yes{background:#E3EDF2;color:var(--primary);}
+  .tag-no{background:var(--warn-bg);color:#8A5A12;}
+  .note{
+    border-left:5px solid var(--accent);background:var(--warn-bg);
+    border-radius:0 8px 8px 0;padding:22px 26px;margin:28px 0;
+  }
+  .note h3{margin-top:0;font-size:19px;}
+  .note p:last-child,.note ol:last-child,.note ul:last-child{margin-bottom:0;}
+  ol{margin:0 0 14px;padding-left:22px;}
+  footer.doc{
+    margin-top:40px;padding-top:22px;border-top:1px solid var(--line);
+    font-size:14px;color:var(--text-soft);
+  }
+  .src{
+    background:var(--bg);border:1px solid var(--line);border-radius:8px;
+    padding:18px 22px;font-size:14.5px;color:var(--text-soft);
+  }
+  .src strong{color:var(--primary);}
+  .actions{max-width:860px;margin:0 auto;padding:0 20px;text-align:right;}
+  button{
+    font-family:inherit;font-size:14px;font-weight:700;cursor:pointer;
+    background:var(--primary);color:var(--white);border:none;
+    border-radius:6px;padding:10px 20px;margin-bottom:16px;
+  }
+  button:hover{background:#00243f;}
+  .bio{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start;margin-bottom:8px;}
+  .bio img{width:160px;height:160px;border-radius:50%;object-fit:cover;border:3px solid var(--accent);flex:0 0 auto;}
+  .bio-text{flex:1 1 320px;}
+  a{color:var(--primary);text-decoration:underline;text-underline-offset:2px;}
+  a:hover{color:#8A5A12;}
+  sup a{text-decoration:none;font-weight:700;font-size:12px;}
+  .refs{font-size:14px;color:var(--text-soft);padding-left:20px;margin:0;}
+  .refs li{margin-bottom:4px;word-break:break-word;}
+  @media (max-width:640px){
+    .card{padding:26px 22px;}
+    h1{font-size:32px;}
+    h2{font-size:26px;}
+    .formula{font-size:16px;padding:18px;}
+  }
+  @media print{
+    body{background:#fff;}
+    .actions{display:none;}
+    .card{border:none;padding:0;}
+    .wrap{padding:0;}
+  }
+</style>
+</head>
+<body>
+
+<div class="actions">
+  <button type="button" onclick="printDoc()">Printen / opslaan als PDF</button>
+</div>
+
+<div class="wrap">
+<article class="card" id="doc">
+
+  <header class="doc">
+    <p class="eyebrow">Begrippenkaart hypothecair advies</p>
+    <h1>Consumptief Besteedbaar Inkomen (CBI)</h1>
+    <p class="sub">Definitie, afbakening en toepassing in de adviespraktijk</p>
+  </header>
+
+  <h2>Definitie</h2>
+
+  <div class="lead">
+    <span class="term">Consumptief Besteedbaar Inkomen (CBI)</span>
+    <p>Het netto maandinkomen minus het bedrag dat een consument gemiddeld structureel per maand spaart, gemeten over een periode van minimaal 1 tot 5 jaar. Met dat gespaarde bedrag bouwt de consument een buffer op voor onverwachte uitgaven.</p>
+    <p>Bedragen die worden gereserveerd voor een consumptief bestedingsdoel — auto, vakantie, wereldreis en dergelijke — vallen hier nadrukkelijk niet onder. Die blijven onderdeel van het CBI.</p>
+  </div>
+
+  <div class="formula">
+    CBI <span>=</span> netto maandinkomen <span>−</span> structurele spaarinleg voor buffer-/vermogensopbouw
+  </div>
+
+  <h2>Afbakening van de spaarcomponent</h2>
+
+  <p>Beslissend is of het gespaarde bedrag uiteindelijk terugvloeit naar consumptie. Sparen voor een auto of een vakantie verlaagt het bestedingspatroon niet, maar verschuift het in de tijd. Alleen structureel sparen dat <em>niet</em> terugvloeit naar consumptie verlaagt het CBI.</p>
+
+  <div class="cols">
+    <div class="col">
+      <span class="tag tag-yes">Wel in mindering</span>
+      <h4>Vermogensopbouw</h4>
+      <ul>
+        <li>Vaste maandelijkse inleg op spaar- of beleggingsrekening zonder bestedingsdoel</li>
+        <li>Opbouw van een financiële buffer voor onvoorziene uitgaven</li>
+        <li>Structurele inleg voor niet-consumptieve doelen, zoals aanvullende oudedagsvoorziening of studieopbouw kinderen</li>
+      </ul>
+    </div>
+    <div class="col">
+      <span class="tag tag-no">Niet in mindering</span>
+      <h4>Uitgestelde consumptie</h4>
+      <ul>
+        <li>Reserveren voor auto, vakantie, wereldreis, verbouwing of inboedel</li>
+        <li>Reserveren voor periodiek terugkerende lasten: verzekeringen, gemeentelijke heffingen, onderhoud</li>
+        <li>Sparen met een vooraf bekend bestedingsmoment</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Meetperiode en onderbouwing</h2>
+
+  <p>Vast te stellen over een aaneengesloten periode van minimaal twaalf maanden, bij voorkeur drie tot vijf jaar, zodat incidentele mee- en tegenvallers worden uitgemiddeld.</p>
+  <p>Aan te tonen met rekeningafschriften van de betaal- én spaarrekening: de saldotoename op spaar- en beleggingsrekeningen minus de opnames in dezelfde periode. Eenmalige stortingen uit schenking, erfenis of bonus blijven buiten beschouwing; die vormen geen structurele spaarcapaciteit.</p>
+
+  <h2>Toepassing in het advies</h2>
+
+  <p>Het CBI maakt zichtbaar welk bedrag een huishouden werkelijk aan lasten kan dragen, los van de genormeerde financieringslastpercentages. Bruikbaar bij:</p>
+  <ul>
+    <li>beoordeling van de haalbaarheid van de gewenste maandlast;</li>
+    <li>onderbouwing van een bewuste afwijking van de leennorm (explain);</li>
+    <li>scenario's rond inkomensterugval, pensionering of arbeidsongeschiktheid;</li>
+    <li>het gesprek over bestedingsruimte na verhuizing of verbouwing.</li>
+  </ul>
+
+  <div class="note">
+    <h3>⚠️ Compliance- en AFM-aandachtspunt</h3>
+    <p>CBI is geen wettelijk begrip. Het komt niet voor in de Tijdelijke regeling hypothecair krediet of het Bgfo, vervangt de wettelijke financieringslastnormen niet en kan die niet opzijzetten.</p>
+    <p>Het risico bij onzorgvuldig gebruik is dat het CBI wordt ingezet als argument om structureel boven de norm te adviseren — "u spaart toch al € 600 per maand" — terwijl juist die spaarcapaciteit de schokbestendigheid van het huishouden vormt. Wordt die opgesoupeerd door een hogere maandlast, dan verdwijnt de buffer voor onvoorziene uitgaven.</p>
+    <p>Leg in het dossier ten minste vast:</p>
+    <ol>
+      <li>de periode en de bronbescheiden waarop het CBI is vastgesteld;</li>
+      <li>de expliciete afweging dat het wegvallen van de spaarcapaciteit voor deze klant aanvaardbaar is, inclusief de gevolgen voor de buffer bij onvoorziene uitgaven.</li>
+    </ol>
+    <p>Bij afwijking van de leennorm blijft de explain-onderbouwing conform artikel 4 lid 2 Trhk leidend. Het CBI is daarbij ondersteunend bewijs, geen zelfstandige grondslag.</p>
+  </div>
+
+  <h2>Bron en status</h2>
+
+  <div class="src">
+    <p><strong>Definitie:</strong> Dennes Roes. De omschrijving onder "Definitie" en de afbakening tussen bufferopbouw en uitgestelde consumptie zijn aan hem toe te schrijven.</p>
+    <p><strong>Aanvulling:</strong> de uitwerking van meetperiode, onderbouwing, toepassing en het compliance-aandachtspunt is redactioneel toegevoegd en maakt geen deel uit van de oorspronkelijke definitie.</p>
+    <p style="margin-bottom:0"><strong>Status:</strong> werkdefinitie voor de adviespraktijk, geen wettelijk of toezichtrechtelijk begrip.</p>
+  </div>
+
+  <h2>Over Dennes Roes</h2>
+
+  <div class="bio">
+    <img src="dennes-roes.jpg" alt="Portret van Dennes Roes" width="160" height="160">
+    <div class="bio-text">
+      <p><a href="https://www.google.com/search?kgmid=%2Fg%2F11vkpgrwv4&amp;q=dennes+roes" target="_blank" rel="noopener">Dennes Roes</a> is een Nederlandse financieel professional en hypotheekspecialist, onder meer bekend als Directeur Hypotheken bij Blinqx Verzekering &amp; Hypotheek en oprichter van eBlinqx Hypotheekadvies (Fastlane).<sup><a href="#b1">1</a> <a href="#b2">2</a> <a href="#b3">3</a></sup></p>
+    </div>
+  </div>
+
+  <h4>Rollen en activiteiten</h4>
+  <ul>
+    <li><strong>Blinqx Verzekering &amp; Hypotheek:</strong> Directeur Hypotheken (en vermeld als oprichter van eBlinqx Hypotheekadvies / Fastlane). Hij spreekt regelmatig over hypotheekacceptatie, AI, data en compliance in het adviesproces.<sup><a href="#b1">1</a> <a href="#b2">2</a> <a href="#b3">3</a> <a href="#b4">4</a></sup></li>
+    <li><strong>Stichting Actief Klantbeheer:</strong> bestuurslid.<sup><a href="#b5">5</a></sup></li>
+    <li><strong>BijMij (Vorden):</strong> vermeld als hypotheekadviseur (D.H. Roes) met diensten als hypotheekadvies, financiële planning, audit van hypotheekdossiers en aan- en verkoopbegeleiding.<sup><a href="#b6">6</a> <a href="#b7">7</a> <a href="#b8">8</a></sup></li>
+  </ul>
+
+  <h4>Achtergrond en profiel</h4>
+  <ul>
+    <li>Volgens zijn LinkedIn-profiel heeft hij 40 jaar ervaring/affiniteit met financieel advies, innovatie en ontwikkeling en is hij verbonden aan Fontys Hogeschool.<sup><a href="#b3">3</a></sup></li>
+    <li>In branche-optredens richt hij zich op het vertalen van complexe fiscale en hypothecaire onderwerpen (zoals eigenwoningreserve, bijleenregeling en strengere acceptatievoorwaarden) naar de adviespraktijk.<sup><a href="#b1">1</a> <a href="#b4">4</a></sup></li>
+  </ul>
+
+  <ol class="refs">
+    <li id="b1"><a href="https://support-eblinqx-connect.nl/informatieronde-acceptatievoorwaarden-hypotheken-2026/" target="_blank" rel="noopener">eBlinqx Connect — Informatieronde acceptatievoorwaarden hypotheken 2026</a></li>
+    <li id="b2"><a href="https://verzekeringhypotheek.blinqx.tech/over-ons/team" target="_blank" rel="noopener">Blinqx Verzekering &amp; Hypotheek — Team</a></li>
+    <li id="b3"><a href="https://nl.linkedin.com/in/dennesroes/nl" target="_blank" rel="noopener">LinkedIn — Dennes Roes</a></li>
+    <li id="b4"><a href="https://www.hypovak.nl/gijs-van-hooijdonk-dennes-roes/" target="_blank" rel="noopener">Hypovak — Gijs van Hooijdonk &amp; Dennes Roes</a></li>
+    <li id="b5"><a href="https://www.actiefklantbeheer.nl/informatie/over-ons/" target="_blank" rel="noopener">Stichting Actief Klantbeheer — Over ons</a></li>
+    <li id="b6"><a href="https://www.bijmij.nl/" target="_blank" rel="noopener">BijMij</a></li>
+    <li id="b7"><a href="https://www.aankoopbegeleider.nl/aankoopbegeleider/dennes-roes/394" target="_blank" rel="noopener">Aankoopbegeleider.nl — Dennes Roes</a></li>
+    <li id="b8"><a href="https://www.hypothecairplanner.nl/adviseur/dh-dennes-roes" target="_blank" rel="noopener">Hypothecairplanner.nl — D.H. (Dennes) Roes</a></li>
+  </ol>
+
+  <footer class="doc">
+    Begrippenkaart Consumptief Besteedbaar Inkomen (CBI) — versie 29 december 2026
+  </footer>
+
+</article>
+</div>
+
+<script>
+function printDoc(){
+  var w = window.open('', '_blank');
+  if(!w){ alert('Sta pop-ups toe om te kunnen printen.'); return; }
+  w.document.open();
+  w.document.write('<!DOCTYPE html><html lang="nl"><head><meta charset="UTF-8"><base href="' + document.baseURI + '"><title>Consumptief Besteedbaar Inkomen (CBI)</title><style>' +
+    document.querySelector('style').innerHTML +
+    'body{background:#fff}.wrap{padding:24px 20px}.card{border:none;padding:0}</style></head><body><div class="wrap">' +
+    document.getElementById('doc').outerHTML +
+    '</div></body></html>');
+  w.document.close();
+  w.focus();
+  setTimeout(function(){ w.print(); }, 350);
+}
+</script>
+
+</body>
+</html>
